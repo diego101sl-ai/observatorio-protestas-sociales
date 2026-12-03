@@ -1,55 +1,55 @@
 {
- "generado": "2026-12-02T02:17:39Z",
+ "generado": "2026-12-03T07:19:34Z",
  "estado": {
   "wb": {
    "ok": true,
-   "series": 962,
-   "detalle": "",
-   "segundos": 18.6,
-   "consultado": "2026-12-02T02:16:53Z"
+   "series": 53,
+   "detalle": "SL.UEM.TOTL.ZS: The read operation timed out; SL.UEM.1524.ZS: HTTP Error 502: Bad Gateway; SL.TLF.CACT.ZS: HTTP Error 502: Bad Gateway; SL.TLF.CACT.FE.ZS: HTTP Error 502: Bad Gateway; SL.TLF.CACT.MA.ZS: HTTP Error 502: Bad Gateway; SL.EMP.TOTL.SP.ZS: HTTP Error 502: Bad Gateway; SL.EMP.VULN.ZS: HTTP Error 502: Bad Gateway; SL.EMP.SELF.ZS: HTTP Error 502: Bad Gateway; SL.UEM.NEET.ZS: HTTP Error 502: Bad Gateway; SL.GDP.PCAP.EM.KD: HTTP Error 502: Bad Gateway; SL.TLF.TOTL.IN: HTTP Error 502: Bad Gateway; SL.AGR.EMPL.ZS: HTTP Error 502: Bad Gateway; SL.IND.EMPL.ZS: HTTP Error 502: Bad Gateway; SL",
+   "segundos": 581.0,
+   "consultado": "2026-12-03T07:18:42Z"
   },
   "ilo": {
    "ok": true,
    "series": 155,
    "detalle": "TRU_DEMP_SEX_AGE_RT_Q/AGE_YTHADULT_YGE15: HTTP Error 400: Bad Request; TRU_DEMP_SEX_AGE_RT_A/AGE_YTHADULT_YGE15: HTTP Error 400: Bad Request",
-   "segundos": 14.1,
-   "consultado": "2026-12-02T02:17:07Z"
+   "segundos": 15.2,
+   "consultado": "2026-12-03T07:18:57Z"
   },
   "datosar": {
    "ok": true,
    "series": 14,
    "detalle": "",
-   "segundos": 20.3,
-   "consultado": "2026-12-02T02:17:28Z"
+   "segundos": 19.9,
+   "consultado": "2026-12-03T07:19:17Z"
   },
   "eurostat": {
    "ok": true,
    "series": 12,
    "detalle": "",
-   "segundos": 1.4,
-   "consultado": "2026-12-02T02:17:29Z"
+   "segundos": 10.1,
+   "consultado": "2026-12-03T07:19:27Z"
   },
   "bls": {
    "ok": true,
    "series": 6,
    "detalle": "",
    "segundos": 0.3,
-   "consultado": "2026-12-02T02:17:29Z"
+   "consultado": "2026-12-03T07:19:28Z"
   },
   "imf": {
    "ok": true,
    "series": 114,
    "detalle": "",
-   "segundos": 3.0,
-   "consultado": "2026-12-02T02:17:32Z"
+   "segundos": 1.8,
+   "consultado": "2026-12-03T07:19:29Z"
   },
   "oecd": {
    "ok": true,
    "series": 48,
    "detalle": "",
-   "segundos": 7.0,
-   "consultado": "2026-12-02T02:17:39Z"
+   "segundos": 4.5,
+   "consultado": "2026-12-03T07:19:34Z"
   }
  },
- "total_series": 1311
+ "total_series": 402
 }

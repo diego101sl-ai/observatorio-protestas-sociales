@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-17T19:07:24Z",
+ "cuando": "2026-12-17T22:53:59Z",
  "consultas": [
   {
    "consulta": "theme:PROTEST",
@@ -35,7 +35,7 @@
    "consulta": "(protest OR protesters OR demonstrators OR demonstration OR \"general strike\" OR riots)",
    "crudos": 0,
    "nuevos": 0,
-   "error": "JSONDecodeError: Invalid \\escape: line 1 column 2843 (char 2842)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "crudos_nuevos": 216,

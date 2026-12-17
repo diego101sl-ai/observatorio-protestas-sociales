@@ -1,55 +1,55 @@
 {
- "generado": "2026-12-16T17:21:40Z",
+ "generado": "2026-12-17T13:06:45Z",
  "estado": {
   "wb": {
    "ok": true,
-   "series": 803,
-   "detalle": "SL.TLF.CACT.ZS: The read operation timed out; SL.TLF.CACT.MA.ZS: HTTP Error 502: Bad Gateway; SL.EMP.TOTL.SP.ZS: HTTP Error 502: Bad Gateway",
-   "segundos": 673.0,
-   "consultado": "2026-12-16T17:20:54Z"
+   "series": 962,
+   "detalle": "",
+   "segundos": 543.5,
+   "consultado": "2026-12-17T13:06:01Z"
   },
   "ilo": {
    "ok": true,
    "series": 155,
    "detalle": "TRU_DEMP_SEX_AGE_RT_Q/AGE_YTHADULT_YGE15: HTTP Error 400: Bad Request; TRU_DEMP_SEX_AGE_RT_A/AGE_YTHADULT_YGE15: HTTP Error 400: Bad Request",
-   "segundos": 15.2,
-   "consultado": "2026-12-16T17:21:09Z"
+   "segundos": 16.0,
+   "consultado": "2026-12-17T13:06:17Z"
   },
   "datosar": {
    "ok": true,
    "series": 14,
    "detalle": "",
-   "segundos": 25.3,
-   "consultado": "2026-12-16T17:21:34Z"
+   "segundos": 23.8,
+   "consultado": "2026-12-17T13:06:40Z"
   },
   "eurostat": {
    "ok": true,
    "series": 12,
    "detalle": "",
    "segundos": 1.3,
-   "consultado": "2026-12-16T17:21:36Z"
+   "consultado": "2026-12-17T13:06:42Z"
   },
   "bls": {
    "ok": true,
    "series": 6,
    "detalle": "",
-   "segundos": 0.3,
-   "consultado": "2026-12-16T17:21:36Z"
+   "segundos": 0.4,
+   "consultado": "2026-12-17T13:06:42Z"
   },
   "imf": {
    "ok": true,
    "series": 114,
    "detalle": "",
-   "segundos": 2.3,
-   "consultado": "2026-12-16T17:21:38Z"
+   "segundos": 2.2,
+   "consultado": "2026-12-17T13:06:44Z"
   },
   "oecd": {
    "ok": true,
    "series": 48,
    "detalle": "",
-   "segundos": 1.4,
-   "consultado": "2026-12-16T17:21:40Z"
+   "segundos": 1.1,
+   "consultado": "2026-12-17T13:06:45Z"
   }
  },
- "total_series": 1152
+ "total_series": 1311
 }

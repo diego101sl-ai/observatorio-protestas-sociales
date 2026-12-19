@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-19T18:35:33Z",
+ "cuando": "2026-12-19T22:19:10Z",
  "consultas": [
   {
    "consulta": "theme:PROTEST",
@@ -9,21 +9,21 @@
   },
   {
    "consulta": "theme:STRIKE",
-   "crudos": 0,
-   "nuevos": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "crudos": 208,
+   "nuevos": 208,
+   "error": null
   },
   {
    "consulta": "theme:PROTEST sourcelang:spanish",
    "crudos": 97,
-   "nuevos": 97,
+   "nuevos": 74,
    "error": null
   },
   {
    "consulta": "theme:PROTEST sourcelang:portuguese",
-   "crudos": 24,
-   "nuevos": 24,
-   "error": null
+   "crudos": 0,
+   "nuevos": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "consulta": "(protesta OR protestas OR manifestacion OR manifestantes OR huelga OR cacerolazo OR \"paro nacional\")",
@@ -35,11 +35,11 @@
    "consulta": "(protest OR protesters OR demonstrators OR demonstration OR \"general strike\" OR riots)",
    "crudos": 0,
    "nuevos": 0,
-   "error": "JSONDecodeError: Invalid \\escape: line 1 column 25281 (char 25280)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
- "crudos_nuevos": 121,
- "previos_conservados": 92,
+ "crudos_nuevos": 282,
+ "previos_conservados": 79,
  "publicados": 106,
  "errores": 4
 }

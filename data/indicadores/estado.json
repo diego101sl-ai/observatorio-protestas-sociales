@@ -1,55 +1,55 @@
 {
- "generado": "2026-12-18T12:52:44Z",
+ "generado": "2026-12-19T12:01:40Z",
  "estado": {
   "wb": {
    "ok": true,
-   "series": 212,
-   "detalle": "SL.TLF.CACT.FE.ZS: The read operation timed out; SL.TLF.CACT.MA.ZS: HTTP Error 502: Bad Gateway; SL.EMP.TOTL.SP.ZS: HTTP Error 502: Bad Gateway; SL.EMP.VULN.ZS: HTTP Error 502: Bad Gateway; SL.EMP.SELF.ZS: HTTP Error 502: Bad Gateway; SL.UEM.NEET.ZS: HTTP Error 502: Bad Gateway; SL.GDP.PCAP.EM.KD: HTTP Error 502: Bad Gateway; SL.TLF.TOTL.IN: HTTP Error 502: Bad Gateway; SL.AGR.EMPL.ZS: HTTP Error 502: Bad Gateway; SL.IND.EMPL.ZS: HTTP Error 502: Bad Gateway; SL.SRV.EMPL.ZS: HTTP Error 502: Bad Gateway; FP.CPI.TOTL.ZG: HTTP Error 502: Bad Gateway; NY.GDP.MKTP.KD.ZG: HTTP Error 502: Bad Gateway;",
-   "segundos": 821.5,
-   "consultado": "2026-12-18T12:52:03Z"
+   "series": 301,
+   "detalle": "SL.TLF.CACT.ZS: HTTP Error 502: Bad Gateway; SL.TLF.CACT.FE.ZS: HTTP Error 502: Bad Gateway; SL.TLF.CACT.MA.ZS: HTTP Error 502: Bad Gateway; SL.EMP.VULN.ZS: HTTP Error 502: Bad Gateway; SL.EMP.SELF.ZS: HTTP Error 502: Bad Gateway; SL.EMP.WORK.ZS: HTTP Error 502: Bad Gateway; SL.UEM.NEET.ZS: HTTP Error 502: Bad Gateway; SL.GDP.PCAP.EM.KD: HTTP Error 502: Bad Gateway; SL.TLF.TOTL.IN: HTTP Error 502: Bad Gateway; SL.IND.EMPL.ZS: HTTP Error 502: Bad Gateway; SL.SRV.EMPL.ZS: HTTP Error 502: Bad Gateway; NY.GDP.MKTP.KD.ZG: HTTP Error 502: Bad Gateway; SI.POV.NAHC: HTTP Error 502: Bad Gateway",
+   "segundos": 165.2,
+   "consultado": "2026-12-19T12:01:00Z"
   },
   "ilo": {
    "ok": true,
    "series": 155,
    "detalle": "TRU_DEMP_SEX_AGE_RT_Q/AGE_YTHADULT_YGE15: HTTP Error 400: Bad Request; TRU_DEMP_SEX_AGE_RT_A/AGE_YTHADULT_YGE15: HTTP Error 400: Bad Request",
-   "segundos": 12.9,
-   "consultado": "2026-12-18T12:52:16Z"
+   "segundos": 14.8,
+   "consultado": "2026-12-19T12:01:15Z"
   },
   "datosar": {
    "ok": true,
    "series": 14,
    "detalle": "",
-   "segundos": 20.0,
-   "consultado": "2026-12-18T12:52:36Z"
+   "segundos": 19.4,
+   "consultado": "2026-12-19T12:01:34Z"
   },
   "eurostat": {
    "ok": true,
    "series": 12,
    "detalle": "",
-   "segundos": 1.5,
-   "consultado": "2026-12-18T12:52:37Z"
+   "segundos": 2.2,
+   "consultado": "2026-12-19T12:01:37Z"
   },
   "bls": {
    "ok": true,
    "series": 6,
    "detalle": "",
-   "segundos": 0.2,
-   "consultado": "2026-12-18T12:52:37Z"
+   "segundos": 0.4,
+   "consultado": "2026-12-19T12:01:37Z"
   },
   "imf": {
    "ok": true,
    "series": 114,
    "detalle": "",
-   "segundos": 2.5,
-   "consultado": "2026-12-18T12:52:40Z"
+   "segundos": 2.4,
+   "consultado": "2026-12-19T12:01:39Z"
   },
   "oecd": {
    "ok": true,
    "series": 48,
    "detalle": "",
-   "segundos": 4.4,
-   "consultado": "2026-12-18T12:52:44Z"
+   "segundos": 1.0,
+   "consultado": "2026-12-19T12:01:40Z"
   }
  },
- "total_series": 561
+ "total_series": 650
 }

@@ -1,54 +1,54 @@
 {
- "generado": "2026-12-22T14:06:21Z",
+ "generado": "2026-12-23T13:42:29Z",
  "estado": {
   "wb": {
    "ok": true,
    "series": 962,
    "detalle": "",
-   "segundos": 13.0,
-   "consultado": "2026-12-22T13:55:51Z"
+   "segundos": 8.8,
+   "consultado": "2026-12-23T13:41:46Z"
   },
   "ilo": {
    "ok": true,
    "series": 155,
    "detalle": "TRU_DEMP_SEX_AGE_RT_Q/AGE_YTHADULT_YGE15: HTTP Error 400: Bad Request; TRU_DEMP_SEX_AGE_RT_A/AGE_YTHADULT_YGE15: HTTP Error 400: Bad Request",
-   "segundos": 13.5,
-   "consultado": "2026-12-22T13:56:04Z"
+   "segundos": 12.3,
+   "consultado": "2026-12-23T13:41:59Z"
   },
   "datosar": {
    "ok": true,
    "series": 14,
    "detalle": "",
-   "segundos": 610.0,
-   "consultado": "2026-12-22T14:06:14Z"
+   "segundos": 23.1,
+   "consultado": "2026-12-23T13:42:22Z"
   },
   "eurostat": {
    "ok": true,
    "series": 12,
    "detalle": "",
-   "segundos": 2.1,
-   "consultado": "2026-12-22T14:06:16Z"
+   "segundos": 1.1,
+   "consultado": "2026-12-23T13:42:23Z"
   },
   "bls": {
    "ok": true,
    "series": 6,
    "detalle": "",
    "segundos": 0.5,
-   "consultado": "2026-12-22T14:06:17Z"
+   "consultado": "2026-12-23T13:42:23Z"
   },
   "imf": {
    "ok": true,
    "series": 114,
    "detalle": "",
-   "segundos": 3.2,
-   "consultado": "2026-12-22T14:06:20Z"
+   "segundos": 4.3,
+   "consultado": "2026-12-23T13:42:28Z"
   },
   "oecd": {
    "ok": true,
    "series": 48,
    "detalle": "",
-   "segundos": 1.2,
-   "consultado": "2026-12-22T14:06:21Z"
+   "segundos": 1.1,
+   "consultado": "2026-12-23T13:42:29Z"
   }
  },
  "total_series": 1311

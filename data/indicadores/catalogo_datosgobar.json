@@ -310,7 +310,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 10,
+   "puntaje": 4,
    "id": "52.1_ASDJ_0_0_37",
    "titulo": "asalariados_sin_descuento_jubilatorio",
    "descripcion": "Tasa de asalariados sin descuento jubilatorio de la Encuesta Permanente de Hogares",
@@ -752,15 +752,6 @@
  "cbt": [
   {
    "puntaje": 26,
-   "id": "444.1_CANASTA_BATAL_0_0_20_94",
-   "titulo": "canasta_basica_total",
-   "descripcion": "Canasta Básica Total",
-   "frecuencia": "R/P1M",
-   "fin": "2025-02-01",
-   "publicador": "Subsecretaría de Programación Macroeconómica"
-  },
-  {
-   "puntaje": 26,
    "id": "150.1_CSTA_BATAL_0_D_20",
    "titulo": "canasta_basica_total",
    "descripcion": "Canasta básica total desde 2016. Pesos corrientes.",
@@ -769,7 +760,16 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 20,
+   "id": "444.1_CANASTA_BATAL_0_0_20_94",
+   "titulo": "canasta_basica_total",
+   "descripcion": "Canasta Básica Total",
+   "frecuencia": "R/P1M",
+   "fin": "2025-02-01",
+   "publicador": "Subsecretaría de Programación Macroeconómica"
+  },
+  {
+   "puntaje": 18,
    "id": "444.1_CANASTA_batotCuyo_0_0_26_47",
    "titulo": "cuyo",
    "descripcion": "Canasta Básica Total. Cuyo",
@@ -778,7 +778,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_batotNoreste_0_0_26_47",
    "titulo": "noreste",
    "descripcion": "Canasta Básica Total. Noreste",
@@ -787,7 +787,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_batotNoroeste_0_0_26_47",
    "titulo": "noroeste",
    "descripcion": "Canasta Básica Total. Noroeste",
@@ -796,7 +796,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_batotPatagonia_0_0_26_47",
    "titulo": "patagonia",
    "descripcion": "Canasta Básica Total. Patagonia",
@@ -805,7 +805,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_batotPampeana_0_0_26_47",
    "titulo": "pampeana",
    "descripcion": "Canasta Básica Total. Pampeana",
@@ -814,7 +814,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_batotGBA_0_0_26_47",
    "titulo": "gran_buenos_aires",
    "descripcion": "Canasta Básica Total. Gran Buenos Aires",
@@ -827,6 +827,15 @@
  "cba": [
   {
    "puntaje": 24,
+   "id": "150.1_CSTA_BARIA_0_D_26",
+   "titulo": "canasta_basica_alimentaria",
+   "descripcion": "Canasta básica alimentaria desde 2016. Pesos corrientes.",
+   "frecuencia": "R/P1M",
+   "fin": "2026-08-01",
+   "publicador": "Subsecretaría de Programación Macroeconómica"
+  },
+  {
+   "puntaje": 18,
    "id": "444.1_CANASTA_BARIAPatagonia_0_0_26_47",
    "titulo": "patagonia",
    "descripcion": "Canasta Básica Alimentaria. Patagonia",
@@ -835,7 +844,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_BARIANoroeste_0_0_26_47",
    "titulo": "noroeste",
    "descripcion": "Canasta Básica Alimentaria. Noroeste",
@@ -844,7 +853,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_BARIA_0_0_26_47",
    "titulo": "canasta_basica_alimentaria",
    "descripcion": "Canasta Básica Alimentaria",
@@ -853,7 +862,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_BARIAPampeana_0_0_26_47",
    "titulo": "pampeana",
    "descripcion": "Canasta Básica Alimentaria. Pampeana",
@@ -862,7 +871,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_BARIACuyo_0_0_26_47",
    "titulo": "cuyo",
    "descripcion": "Canasta Básica Alimentaria. Cuyo",
@@ -871,7 +880,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_BARIANoreste_0_0_26_47",
    "titulo": "noreste",
    "descripcion": "Canasta Básica Alimentaria. Noreste",
@@ -880,21 +889,12 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "444.1_CANASTA_BARIAGBA_0_0_26_47",
    "titulo": "gran_buenos_aires",
    "descripcion": "Canasta Básica Alimentaria. Gran Buenos Aires",
    "frecuencia": "R/P1M",
    "fin": "2025-12-01",
-   "publicador": "Subsecretaría de Programación Macroeconómica"
-  },
-  {
-   "puntaje": 24,
-   "id": "150.1_CSTA_BARIA_0_D_26",
-   "titulo": "canasta_basica_alimentaria",
-   "descripcion": "Canasta básica alimentaria desde 2016. Pesos corrientes.",
-   "frecuencia": "R/P1M",
-   "fin": "2026-08-01",
    "publicador": "Subsecretaría de Programación Macroeconómica"
   }
  ],
@@ -1069,7 +1069,7 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 24,
+   "puntaje": 18,
    "id": "309.1_INDICE_DE_ADO_0_M_45",
    "titulo": "indice_actividad_ibc_br_desest",
    "descripcion": "Índice de actividad (IBC-Br) Desestacionalizado",
@@ -1088,15 +1088,6 @@
   },
   {
    "puntaje": 10,
-   "id": "143.1_NO_PR_2004_A_31",
-   "titulo": "emae_desestacionalizada",
-   "descripcion": "EMAE desestacionalizado. Base 2004",
-   "frecuencia": "R/P1Y",
-   "fin": "2025-01-01",
-   "publicador": "Subsecretaría de Programación Macroeconómica"
-  },
-  {
-   "puntaje": 10,
    "id": "143.2_ICE_SER_VM_2004_A_34",
    "titulo": "emae_desestacionalizada_vm",
    "descripcion": "EMAE desestacionalizado. Base 2004. Variación % mensual",
@@ -1105,7 +1096,16 @@
    "publicador": "Subsecretaría de Programación Macroeconómica"
   },
   {
-   "puntaje": 10,
+   "puntaje": 4,
+   "id": "143.1_NO_PR_2004_A_31",
+   "titulo": "emae_desestacionalizada",
+   "descripcion": "EMAE desestacionalizado. Base 2004",
+   "frecuencia": "R/P1Y",
+   "fin": "2025-01-01",
+   "publicador": "Subsecretaría de Programación Macroeconómica"
+  },
+  {
+   "puntaje": 4,
    "id": "143.1_ICE_SER_VM_2004_A_34",
    "titulo": "emae_desestacionalizada_vm",
    "descripcion": "EMAE desestacionalizado. Base 2004. Variación % mensual",

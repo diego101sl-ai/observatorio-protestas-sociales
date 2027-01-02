@@ -1,5 +1,5 @@
 {
- "cuando": "2027-01-01T20:04:45Z",
+ "cuando": "2027-01-02T01:18:54Z",
  "consultas": [
   {
    "consulta": "theme:PROTEST",
@@ -10,26 +10,26 @@
   {
    "consulta": "theme:STRIKE",
    "crudos": 250,
-   "nuevos": 204,
+   "nuevos": 202,
    "error": null
   },
   {
    "consulta": "theme:PROTEST sourcelang:spanish",
    "crudos": 250,
-   "nuevos": 205,
+   "nuevos": 182,
    "error": null
   },
   {
    "consulta": "theme:PROTEST sourcelang:portuguese",
-   "crudos": 0,
-   "nuevos": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "crudos": 250,
+   "nuevos": 217,
+   "error": null
   },
   {
    "consulta": "(protesta OR protestas OR manifestacion OR manifestantes OR huelga OR cacerolazo OR \"paro nacional\")",
-   "crudos": 4,
-   "nuevos": 4,
-   "error": null
+   "crudos": 0,
+   "nuevos": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "consulta": "(protest OR protesters OR demonstrators OR demonstration OR \"general strike\" OR riots)",
@@ -38,8 +38,8 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
- "crudos_nuevos": 663,
- "previos_conservados": 241,
+ "crudos_nuevos": 851,
+ "previos_conservados": 195,
  "publicados": 250,
  "errores": 2
 }
